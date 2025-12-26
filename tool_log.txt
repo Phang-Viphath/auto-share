@@ -1,0 +1,89 @@
+2024-12-31 15:50:00,756 - ====== WebDriver manager ======
+2024-12-31 15:50:01,888 - Get LATEST chromedriver version for google-chrome
+2024-12-31 15:50:02,123 - Get LATEST chromedriver version for google-chrome
+2024-12-31 15:50:02,303 - Get LATEST chromedriver version for google-chrome
+2024-12-31 15:50:02,715 - WebDriver version 131.0.6778.204 selected
+2024-12-31 15:50:02,717 - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/131.0.6778.204/win32/chromedriver-win32.zip
+2024-12-31 15:50:02,717 - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/131.0.6778.204/win32/chromedriver-win32.zip
+2024-12-31 15:50:02,938 - Driver downloading response is 200
+2024-12-31 15:50:04,761 - Get LATEST chromedriver version for google-chrome
+2024-12-31 15:50:05,234 - Driver has been saved in cache [C:\Users\NaNa\.wdm\drivers\chromedriver\win64\131.0.6778.204]
+2024-12-31 15:50:09,750 - Opened Facebook login page.
+2024-12-31 15:50:10,176 - Logged in to Facebook. Waiting for the homepage to load...
+2024-12-31 15:50:21,164 - Navigated to: https://www.facebook.com/share/r/19bQSmXQ5C/
+2024-12-31 15:50:22,740 - Error: Message: element click intercepted: Element <div aria-label="Share" class="x1i10hfl xjqpnuy xa49m3k xqeqjp1 x2hbi6w x13fuv20 xu3j5b3 x1q0q8m5 x26u7qi x1ypdohk xdl72j9 x2lah0s xe8uvvx xdj266r x11i5rnm xat24cr x1mh8g0r x2lwn1j xeuugli x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1q0g3np x87ps6o x1lku1pv x1a2a7pz x6s0dn4 xzolkzo x12go9s9 x1rnf11y xprq8jg x972fbf xcfux6l x1qhh985 xm0m39n x9f619 x78zum5 xl56j7k xexx8yu x4uap5 x18d9i69 xkhd6sd x1n2onr6 x1vqgdyp x100vrsf x1qhmfi1" role="button" tabindex="0">...</div> is not clickable at point (993, 616). Other element would receive the click: <div class="x1uvtmcs x4k7w5x x1h91t0o x1beo9mf xaigb6o x12ejxvf x3igimt xarpa2k xedcshv x1lytzrv x1t2pt76 x7ja8zs x1n2onr6 x1qrby5j x1jfb8zj" tabindex="-1">...</div>
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x0091EC13+23731]
+	(No symbol) [0x008AC394]
+	(No symbol) [0x0078BE63]
+	(No symbol) [0x007D5C97]
+	(No symbol) [0x007D40E9]
+	(No symbol) [0x007D1D0D]
+	(No symbol) [0x007D1022]
+	(No symbol) [0x007C5F57]
+	(No symbol) [0x007F1E5C]
+	(No symbol) [0x007C59A4]
+	(No symbol) [0x007F20F4]
+	(No symbol) [0x0080B46E]
+	(No symbol) [0x007F1BF6]
+	(No symbol) [0x007C3F35]
+	(No symbol) [0x007C4EBD]
+	GetHandleVerifier [0x00BFF0D3+3039603]
+	GetHandleVerifier [0x00C12DEA+3120778]
+	GetHandleVerifier [0x00C0B592+3089970]
+	GetHandleVerifier [0x009B43B0+635984]
+	(No symbol) [0x008B4DCD]
+	(No symbol) [0x008B2068]
+	(No symbol) [0x008B2205]
+	(No symbol) [0x008A4FD0]
+	BaseThreadInitThunk [0x76017BA9+25]
+	RtlInitializeExceptionChain [0x7727C0CB+107]
+	RtlClearBits [0x7727C04F+191]
+
+2024-12-31 15:50:22,785 - Traceback: Traceback (most recent call last):
+  File "c:\Users\NaNa\Desktop\Auto-Share\test6.py", line 97, in facebook_share
+    share_button.click()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\NaNa\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 94, in click
+    self._execute(Command.CLICK_ELEMENT)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NaNa\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 395, in _execute
+    return self._parent.execute(command, params)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\NaNa\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\NaNa\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <div aria-label="Share" class="x1i10hfl xjqpnuy xa49m3k xqeqjp1 x2hbi6w x13fuv20 xu3j5b3 x1q0q8m5 x26u7qi x1ypdohk xdl72j9 x2lah0s xe8uvvx xdj266r x11i5rnm xat24cr x1mh8g0r x2lwn1j xeuugli x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1q0g3np x87ps6o x1lku1pv x1a2a7pz x6s0dn4 xzolkzo x12go9s9 x1rnf11y xprq8jg x972fbf xcfux6l x1qhh985 xm0m39n x9f619 x78zum5 xl56j7k xexx8yu x4uap5 x18d9i69 xkhd6sd x1n2onr6 x1vqgdyp x100vrsf x1qhmfi1" role="button" tabindex="0">...</div> is not clickable at point (993, 616). Other element would receive the click: <div class="x1uvtmcs x4k7w5x x1h91t0o x1beo9mf xaigb6o x12ejxvf x3igimt xarpa2k xedcshv x1lytzrv x1t2pt76 x7ja8zs x1n2onr6 x1qrby5j x1jfb8zj" tabindex="-1">...</div>
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x0091EC13+23731]
+	(No symbol) [0x008AC394]
+	(No symbol) [0x0078BE63]
+	(No symbol) [0x007D5C97]
+	(No symbol) [0x007D40E9]
+	(No symbol) [0x007D1D0D]
+	(No symbol) [0x007D1022]
+	(No symbol) [0x007C5F57]
+	(No symbol) [0x007F1E5C]
+	(No symbol) [0x007C59A4]
+	(No symbol) [0x007F20F4]
+	(No symbol) [0x0080B46E]
+	(No symbol) [0x007F1BF6]
+	(No symbol) [0x007C3F35]
+	(No symbol) [0x007C4EBD]
+	GetHandleVerifier [0x00BFF0D3+3039603]
+	GetHandleVerifier [0x00C12DEA+3120778]
+	GetHandleVerifier [0x00C0B592+3089970]
+	GetHandleVerifier [0x009B43B0+635984]
+	(No symbol) [0x008B4DCD]
+	(No symbol) [0x008B2068]
+	(No symbol) [0x008B2205]
+	(No symbol) [0x008A4FD0]
+	BaseThreadInitThunk [0x76017BA9+25]
+	RtlInitializeExceptionChain [0x7727C0CB+107]
+	RtlClearBits [0x7727C04F+191]
+
+

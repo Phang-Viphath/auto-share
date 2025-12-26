@@ -1,0 +1,7 @@
+[2025-01-01 00:50:08] Application icon loaded successfully.
+[2025-01-01 00:54:30] Application icon loaded successfully.
+[2025-01-01 00:58:11] Application icon loaded successfully.
+[2025-01-01 01:05:25] Resolved icon path: C:\Users\NaNa\Desktop\Auto-Share\facebook.png
+[2025-01-01 01:05:25] Application icon loaded successfully.
+[2025-01-01 01:08:00] Application icon loaded successfully.
+[2025-01-01 01:08:57] Error setting application icon: Too early to create image: no default root window
